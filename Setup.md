@@ -42,7 +42,7 @@ Retrofit.Builder()
 
 > If you don't want to support changing mock response through Bubble in run time, you just have to do these first three steps. 
 
-### 4. declare `BubbleActivity` in AndroidManifest
+### 4. Declare `BubbleActivity` in AndroidManifest
 - You have to implement your `AppTheme.NoActionBar` style, or just use `AppTheme` is fine as well. 
 
 ```
