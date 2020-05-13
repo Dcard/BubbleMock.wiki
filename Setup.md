@@ -67,18 +67,3 @@ class YourActivity: AppCompatActivity(){
     }
 }
 ```
-
-## Attention
-Cause Bubble is a type of Notification, you have to make sure that it's enable. 
-You can check the switches below are all turn on.
-
-### Developer options
-- In Android 10, Bubble SDK is not public, so you have to enable it in **Developer options**
-<img src="https://github.com/Dcard/BubbleMock/blob/master/github_image/Screenshot_20200512-222840.png" width="200">
-
-### App info > Notifications
-<img src="https://github.com/Dcard/BubbleMock/blob/master/github_image/Screenshot_20200512-222936.png" width="200">
-
-### App info > Notifications > Mock Bubble
-- If you enable `Do Not Disturb` mode, It make sure that you check the option `Override Do Not Disturb` 
-<img src="https://github.com/Dcard/BubbleMock/blob/master/github_image/Screenshot_20200512-222944.png" width="200">
