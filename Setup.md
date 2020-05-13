@@ -67,3 +67,7 @@ class YourActivity: AppCompatActivity(){
     }
 }
 ```
+
+------
+- Right now you can prepare you mock model. check out [Mock Model Chapter](https://github.com/Dcard/BubbleMock/wiki/Mock-Model).
+- If you want to know how to use Bubble Interface, check out [Bubble Chapter](https://github.com/Dcard/BubbleMock/wiki/How-to-use-Bubble)
