@@ -3,7 +3,7 @@ This chapter would show you how to setup BubbleMock. If you **DO NOT** want to s
 ### 1. Import library [![](https://jitpack.io/v/Dcard/BubbleMock.svg)](https://jitpack.io/#Dcard/BubbleMock)
 
 ```
-implementation 'com.github.Dcard:BubbleMock:0.0.6'
+implementation 'com.github.Dcard:BubbleMock:0.0.7'
 ```
 
 ### 2. Init `MockBubbleManager` with `MockResource`
